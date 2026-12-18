@@ -3,9 +3,23 @@
   "displayName": "UGCdrop",
   "version": "1.0.0",
   "description": "Make UGC video ads for TikTok, Reels and YouTube Shorts from real creator clips, and post them to your social accounts.",
-  "author": { "name": "UGCdrop", "url": "https://ugcdrop.com" },
+  "author": {
+    "name": "UGCdrop",
+    "url": "https://ugcdrop.com"
+  },
   "homepage": "https://ugcdrop.com",
   "repository": "https://github.com/shipandsail/ugcdrop-claude-plugin",
   "license": "MIT",
-  "keywords": ["ugc", "ugc ads", "video ads", "tiktok", "reels", "youtube shorts", "social media scheduling", "marketing"]
+  "keywords": [
+    "ugc",
+    "ugc ads",
+    "video ads",
+    "tiktok",
+    "reels",
+    "youtube shorts",
+    "social media scheduling",
+    "marketing"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://ugcdrop.com/privacy.html"
 }
