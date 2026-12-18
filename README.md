@@ -36,4 +36,4 @@ A UGCdrop account (free to create at https://ugcdrop.com). Rendering and downloa
 ## Docs and support
 
 - Tool reference: https://ugcdrop.com/docs/mcp-studio
-- Support: admin@ugcdrop.com
+- Support: support@ugcdrop.com

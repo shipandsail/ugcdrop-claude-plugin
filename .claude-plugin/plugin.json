@@ -21,5 +21,8 @@
     "marketing"
   ],
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://ugcdrop.com/privacy.html"
+  "privacyPolicyUrl": "https://ugcdrop.com/privacy.html",
+  "supportUrl": "https://ugcdrop.com/docs/mcp-studio",
+  "documentationUrl": "https://ugcdrop.com/docs/mcp-studio",
+  "termsOfServiceUrl": "https://ugcdrop.com/terms.html"
 }
