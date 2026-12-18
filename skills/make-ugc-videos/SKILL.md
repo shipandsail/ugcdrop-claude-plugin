@@ -13,7 +13,7 @@ Studio videos are edited, not generated: each one is a real creator hook clip wi
 2. Write the hooks. One short line per video, in the voice of a real person on TikTok or Reels. Use the count the user asked for (default 5). Don't invent product claims the user didn't give you.
 3. Pick the sound. By default choose a `music_type`. For a specific vibe or a trending sound, call `search_sounds` and keep the chosen id for `sound_id`.
 4. Quote it. Call `preview_render_cost` with `text_hooks`, the `music_type` and the demo id in `demo_ids`. Tell the user the cost in one line and ask them to confirm.
-5. Render. After they confirm, call `generate_videos` with the same inputs and the `cost_token` exactly as returned. Check progress with `get_session_status` when the user asks.
+5. Render. After they confirm, call `generate_videos` with the same inputs and the cost code from the preview, exactly as returned. Check progress with `get_session_status` when the user asks.
 6. If the account doesn't have enough credits, say so plainly and stop.
 
 Decline requests to copy a real person's likeness or to make misleading health or money claims.
