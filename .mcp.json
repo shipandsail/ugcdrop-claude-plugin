@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ugcdrop": {
+      "type": "http",
+      "url": "https://mcp-studio.ugcdrop.com/mcp"
+    }
+  }
+}
